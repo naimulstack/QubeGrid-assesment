@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata } from 'next';
 import {
   Inter,
   Plus_Jakarta_Sans,
@@ -30,7 +30,7 @@ const poppins = Poppins({
   display: 'swap',
 });
 
-const playfairDisplay =Playfair_Display({
+const playfairDisplay = Playfair_Display({
   subsets: ['latin'],
   weight: ['500', '600', '700'],
   variable: '--font-playfair',
@@ -50,7 +50,6 @@ const roboto = Roboto({
   variable: '--font-roboto',
   display: 'swap',
 });
-
 
 export const metadata: Metadata = {
   title: 'QubeGrid Studio Pro — Live Storefront Theme Customizer',
@@ -74,7 +73,7 @@ export default function RootLayout({
 
   return (
     <html lang="en" className={fontVariables}>
-      <body className="font-sans antialiased bg-slate-100 text-slate-900">
+      <body className="bg-slate-100 font-sans text-slate-900 antialiased">
         {children}
       </body>
     </html>
