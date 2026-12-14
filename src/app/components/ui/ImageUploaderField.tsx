@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { Upload, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
 
@@ -85,19 +86,18 @@ export default function ImageUploaderField({
 
       {value && (
         <div className="relative mt-2 h-24 w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
-          <img
+          <Image
             src={value}
             alt="Preview"
-            className="h-full w-full object-cover"
-            onError={(e) => {
-              e.currentTarget.style.display = 'none';
-            }}
+            fill
+            unoptimized
+            className="object-cover"
           />
           <button
             type="button"
             onClick={handleClear}
             title="Remove image"
-            className="absolute right-2 top-2 flex h-6 w-6 items-center justify-center rounded-full bg-slate-900/75 text-white hover:bg-slate-900"
+            className="absolute right-2 top-2 z-10 flex h-6 w-6 items-center justify-center rounded-full bg-slate-900/75 text-white hover:bg-slate-900"
           >
             <X className="h-3.5 w-3.5" />
           </button>
